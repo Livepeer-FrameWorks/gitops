@@ -1,0 +1,903 @@
+platform_version: v0.3.19-rc3
+git_commit: 322dbadf97b6de9fe62e1275bad997763b64df09
+release_date: 2026-12-14T18:44:55Z
+min_cli_version: v0.3.19-rc3
+
+services:
+  - name: bosun
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-bosun:v0.3.19-rc3
+    digest: sha256:7724f91ac98876bec0d50e41288598851d0467489f1e49db0bd3728128a6a210
+    source_hash: sha256:2f778a82c3be8d020b317ac1a232bf1ae9fd22ea688551311988857b7f5869aa
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-bosun:v0.3.19-rc3
+        digest: sha256:7724f91ac98876bec0d50e41288598851d0467489f1e49db0bd3728128a6a210
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-bosun:v0.3.19-rc3
+        digest: sha256:7724f91ac98876bec0d50e41288598851d0467489f1e49db0bd3728128a6a210
+  - name: bridge
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-bridge:v0.3.19-rc3
+    digest: sha256:4a5c593fb651261f96cb9877ada8a2ad4ec5576a58ad4f5f061c573ac335dbe3
+    source_hash: sha256:d133c88b0912f1921b6e5ba27c19ee7bc5fbe08ce8d218d5f1327f0a9ac0441a
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-bridge:v0.3.19-rc3
+        digest: sha256:4a5c593fb651261f96cb9877ada8a2ad4ec5576a58ad4f5f061c573ac335dbe3
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-bridge:v0.3.19-rc3
+        digest: sha256:4a5c593fb651261f96cb9877ada8a2ad4ec5576a58ad4f5f061c573ac335dbe3
+  - name: chandler
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-chandler:v0.3.19-rc3
+    digest: sha256:8981a64546cea96015ec39b87795fab879ade2cbf5ece74906d80939fbe47fd1
+    source_hash: sha256:b603324934e2dfec35b0b7dd7e57e2db6a64cdb353138a521218891f8619a15b
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-chandler:v0.3.19-rc3
+        digest: sha256:8981a64546cea96015ec39b87795fab879ade2cbf5ece74906d80939fbe47fd1
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-chandler:v0.3.19-rc3
+        digest: sha256:8981a64546cea96015ec39b87795fab879ade2cbf5ece74906d80939fbe47fd1
+  - name: commodore
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-commodore:v0.3.19-rc3
+    digest: sha256:261fd7c5a423d689b7b59783c4f84e11814b69fd6b5a83851e0c9c0492d5f67d
+    source_hash: sha256:48cd926714dae697cc0793445c922c44b0f5951f77c333d445cc323e65c270c9
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-commodore:v0.3.19-rc3
+        digest: sha256:261fd7c5a423d689b7b59783c4f84e11814b69fd6b5a83851e0c9c0492d5f67d
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-commodore:v0.3.19-rc3
+        digest: sha256:261fd7c5a423d689b7b59783c4f84e11814b69fd6b5a83851e0c9c0492d5f67d
+  - name: deckhand
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-deckhand:v0.3.19-rc3
+    digest: sha256:f53d3b8df6898f22136f4380e201016656aa3463bb74f666123f4ead9cb73992
+    source_hash: sha256:9042414a203d8a42cd2544b757447f092dd41f85ac491405bcd5b7c02839ef9e
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-deckhand:v0.3.19-rc3
+        digest: sha256:f53d3b8df6898f22136f4380e201016656aa3463bb74f666123f4ead9cb73992
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-deckhand:v0.3.19-rc3
+        digest: sha256:f53d3b8df6898f22136f4380e201016656aa3463bb74f666123f4ead9cb73992
+  - name: decklog
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-decklog:v0.3.19-rc3
+    digest: sha256:8589de8c4de9806e40892c7b703132b0a109260cb6031bcaa85616ca8175672c
+    source_hash: sha256:e40b725408b547a57cde5b427c8b7fd486bdb7b56d64798c6bda1d1c5dbb29cb
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-decklog:v0.3.19-rc3
+        digest: sha256:8589de8c4de9806e40892c7b703132b0a109260cb6031bcaa85616ca8175672c
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-decklog:v0.3.19-rc3
+        digest: sha256:8589de8c4de9806e40892c7b703132b0a109260cb6031bcaa85616ca8175672c
+  - name: edge
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-edge:v0.3.19-rc3
+    digest: sha256:9b466949453797e50eebed615c17fd9050fc535e257a477943157f762d96956f
+    source_hash: sha256:114443c2648ced6aaedb4e9efe3b3e858ffb23d8716a71551ed7c07308a3462f
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-edge:v0.3.19-rc3
+        digest: sha256:9b466949453797e50eebed615c17fd9050fc535e257a477943157f762d96956f
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-edge:v0.3.19-rc3
+        digest: sha256:9b466949453797e50eebed615c17fd9050fc535e257a477943157f762d96956f
+    variants: {"cpu":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3","digest":"sha256:9b466949453797e50eebed615c17fd9050fc535e257a477943157f762d96956f","images":{"dockerhub":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3","digest":"sha256:9b466949453797e50eebed615c17fd9050fc535e257a477943157f762d96956f"},"ghcr":{"image":"ghcr.io/livepeer-frameworks/frameworks-edge:v0.3.19-rc3","digest":"sha256:9b466949453797e50eebed615c17fd9050fc535e257a477943157f762d96956f"}}},"cuda":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3-onnx-cuda","digest":"sha256:c51316f88ab6350a77d2881615d2665ad6ba7ceb4c9c6424acd30247b5b13d57","images":{"dockerhub":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3-onnx-cuda","digest":"sha256:c51316f88ab6350a77d2881615d2665ad6ba7ceb4c9c6424acd30247b5b13d57"},"ghcr":{"image":"ghcr.io/livepeer-frameworks/frameworks-edge:v0.3.19-rc3-onnx-cuda","digest":"sha256:c51316f88ab6350a77d2881615d2665ad6ba7ceb4c9c6424acd30247b5b13d57"}}},"tensorrt":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3-onnx-tensorrt","digest":"sha256:dde4f8ef8b327ea741e4b336ac31e6cef07a799c29b8d3a4ada6ebef30b00352","images":{"dockerhub":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3-onnx-tensorrt","digest":"sha256:dde4f8ef8b327ea741e4b336ac31e6cef07a799c29b8d3a4ada6ebef30b00352"},"ghcr":{"image":"ghcr.io/livepeer-frameworks/frameworks-edge:v0.3.19-rc3-onnx-tensorrt","digest":"sha256:dde4f8ef8b327ea741e4b336ac31e6cef07a799c29b8d3a4ada6ebef30b00352"}}},"openvino":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3-onnx-openvino","digest":"sha256:eb82c16de2fd1cec2b5b119216c07665efedac5e58ca70df67d15cfc3b773c94","images":{"dockerhub":{"image":"livepeerframeworks/frameworks-edge:v0.3.19-rc3-onnx-openvino","digest":"sha256:eb82c16de2fd1cec2b5b119216c07665efedac5e58ca70df67d15cfc3b773c94"},"ghcr":{"image":"ghcr.io/livepeer-frameworks/frameworks-edge:v0.3.19-rc3-onnx-openvino","digest":"sha256:eb82c16de2fd1cec2b5b119216c07665efedac5e58ca70df67d15cfc3b773c94"}}}}
+  - name: foghorn
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-foghorn:v0.3.19-rc3
+    digest: sha256:191c35705f1c292ab9eac761ab1694099c2d59f8d838b803beaecfd09a026939
+    source_hash: sha256:292bcd13cbd9bfec815581ec4cee7877ac8b5257ed956199e8b19dc89dc4d6af
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-foghorn:v0.3.19-rc3
+        digest: sha256:191c35705f1c292ab9eac761ab1694099c2d59f8d838b803beaecfd09a026939
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-foghorn:v0.3.19-rc3
+        digest: sha256:191c35705f1c292ab9eac761ab1694099c2d59f8d838b803beaecfd09a026939
+  - name: lookout
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-lookout:v0.3.19-rc3
+    digest: sha256:55abdc799b6340ba4f2f3050fcb9365b816fa5ecaf0df8ad907bc73b44f4cb47
+    source_hash: sha256:3fc424eff47742596fc7fb3527a90e80178a26a3d9d8d5589adea65ec4383e25
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-lookout:v0.3.19-rc3
+        digest: sha256:55abdc799b6340ba4f2f3050fcb9365b816fa5ecaf0df8ad907bc73b44f4cb47
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-lookout:v0.3.19-rc3
+        digest: sha256:55abdc799b6340ba4f2f3050fcb9365b816fa5ecaf0df8ad907bc73b44f4cb47
+  - name: navigator
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-navigator:v0.3.19-rc3
+    digest: sha256:3eea8eb6962d9a869237b7046c5a70fe50ce276eb225dd5bc580bd90b0e80394
+    source_hash: sha256:b10cecda0d6f9767140a13072097a9d89d07e0b31da59b8918ae0f7aeb6e32aa
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-navigator:v0.3.19-rc3
+        digest: sha256:3eea8eb6962d9a869237b7046c5a70fe50ce276eb225dd5bc580bd90b0e80394
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-navigator:v0.3.19-rc3
+        digest: sha256:3eea8eb6962d9a869237b7046c5a70fe50ce276eb225dd5bc580bd90b0e80394
+  - name: network-observer
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-network-observer:v0.3.19-rc3
+    digest: sha256:ec2b2de6ae8614c0cb180eea43deaa530850001b2db5c80575114a56cadd47e6
+    source_hash: sha256:5c06b590d87ddaf373fbb2dcd103e34d0ada19c5686e2f77b04e81460217bc34
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-network-observer:v0.3.19-rc3
+        digest: sha256:ec2b2de6ae8614c0cb180eea43deaa530850001b2db5c80575114a56cadd47e6
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-network-observer:v0.3.19-rc3
+        digest: sha256:ec2b2de6ae8614c0cb180eea43deaa530850001b2db5c80575114a56cadd47e6
+  - name: periscope-ingest
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-periscope-ingest:v0.3.19-rc3
+    digest: sha256:ce5c06db3e0b2415b4324a7d4c8a64c27a77089d4f6fc3857eb847e84408a8fd
+    source_hash: sha256:0a055f24f0f6d7334a79b0b42c426cf9037a8051501d79b5e22a7ed75426d2ff
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-periscope-ingest:v0.3.19-rc3
+        digest: sha256:ce5c06db3e0b2415b4324a7d4c8a64c27a77089d4f6fc3857eb847e84408a8fd
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-periscope-ingest:v0.3.19-rc3
+        digest: sha256:ce5c06db3e0b2415b4324a7d4c8a64c27a77089d4f6fc3857eb847e84408a8fd
+  - name: periscope-metering
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-periscope-metering:v0.3.19-rc3
+    digest: sha256:c3acbd4f98b18672c7f3e824183bd230b2c27d2e9d423c4de0599e094599d222
+    source_hash: sha256:fe71953bbe1c81ce8d1c8120ad390e320388f9d33f145a163880be30ea015c90
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-periscope-metering:v0.3.19-rc3
+        digest: sha256:c3acbd4f98b18672c7f3e824183bd230b2c27d2e9d423c4de0599e094599d222
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-periscope-metering:v0.3.19-rc3
+        digest: sha256:c3acbd4f98b18672c7f3e824183bd230b2c27d2e9d423c4de0599e094599d222
+  - name: periscope-query
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-periscope-query:v0.3.19-rc3
+    digest: sha256:dd7553902c9dc1fd592c1beb8456e9577fdec9672d0204b31cfe3aecde30e4a4
+    source_hash: sha256:09e8a0ed0262cd28ad156e8c32c37cfcd7c01ab965ec4a9e1acdd9d6602103df
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-periscope-query:v0.3.19-rc3
+        digest: sha256:dd7553902c9dc1fd592c1beb8456e9577fdec9672d0204b31cfe3aecde30e4a4
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-periscope-query:v0.3.19-rc3
+        digest: sha256:dd7553902c9dc1fd592c1beb8456e9577fdec9672d0204b31cfe3aecde30e4a4
+  - name: purser
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-purser:v0.3.19-rc3
+    digest: sha256:efd3b2741942bf4e4200150cd78495fef8735ff147bfb29ca9076501ad10b503
+    source_hash: sha256:495e53f26a63930f019f70572d8c7fb902cbf16f1be4a6ec0f54194ae31b58b3
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-purser:v0.3.19-rc3
+        digest: sha256:efd3b2741942bf4e4200150cd78495fef8735ff147bfb29ca9076501ad10b503
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-purser:v0.3.19-rc3
+        digest: sha256:efd3b2741942bf4e4200150cd78495fef8735ff147bfb29ca9076501ad10b503
+  - name: quartermaster
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-quartermaster:v0.3.19-rc3
+    digest: sha256:585ce1c44f42e7bbbfd6b3bab468a05d07ba808ca31a2d476d7c34071a3688fd
+    source_hash: sha256:8d823c4e49c9e9ccda07a2294a827388b64634715c89396847f8cb198c62639e
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-quartermaster:v0.3.19-rc3
+        digest: sha256:585ce1c44f42e7bbbfd6b3bab468a05d07ba808ca31a2d476d7c34071a3688fd
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-quartermaster:v0.3.19-rc3
+        digest: sha256:585ce1c44f42e7bbbfd6b3bab468a05d07ba808ca31a2d476d7c34071a3688fd
+  - name: signalman
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-signalman:v0.3.19-rc3
+    digest: sha256:efb4b563df012037d15cfe54b3ad2ad7e6effb8a97c72dd546bf82af884b523a
+    source_hash: sha256:088edefa93bb577076fb194020d461fb1d8a21e99350dee6f429a45b6514606e
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-signalman:v0.3.19-rc3
+        digest: sha256:efb4b563df012037d15cfe54b3ad2ad7e6effb8a97c72dd546bf82af884b523a
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-signalman:v0.3.19-rc3
+        digest: sha256:efb4b563df012037d15cfe54b3ad2ad7e6effb8a97c72dd546bf82af884b523a
+  - name: skipper
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-skipper:v0.3.19-rc3
+    digest: sha256:609a15e112507a6654ca383050ee0064389dc4f516b872c2476410c32ec71d63
+    source_hash: sha256:d8d42753fe01219c18df6c8db8a3823d02c5ce5250f9884a332ed3dd5f72d270
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-skipper:v0.3.19-rc3
+        digest: sha256:609a15e112507a6654ca383050ee0064389dc4f516b872c2476410c32ec71d63
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-skipper:v0.3.19-rc3
+        digest: sha256:609a15e112507a6654ca383050ee0064389dc4f516b872c2476410c32ec71d63
+  - name: steward
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-steward:v0.3.19-rc3
+    digest: sha256:95ae851d4ebe32bcfbc01dc321aa9ed33998350104402c15e214feab1c8671f3
+    source_hash: sha256:c0b3b4c191a8ee3f72ee1cd3ca1f47cafda64211079ca1f48e717b0dda817196
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-steward:v0.3.19-rc3
+        digest: sha256:95ae851d4ebe32bcfbc01dc321aa9ed33998350104402c15e214feab1c8671f3
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-steward:v0.3.19-rc3
+        digest: sha256:95ae851d4ebe32bcfbc01dc321aa9ed33998350104402c15e214feab1c8671f3
+  - name: network-prober
+    service_version: v0.3.19-rc1
+    image: livepeerframeworks/frameworks-network-prober:v0.3.19-rc1
+    digest: sha256:a1ba8c6aa6524f8c09b1587019ea11ad96892ca4da1d22dbce0ef2fd461bc3a0
+    source_hash: sha256:7c7d102507c9701f40c03c7f76bf6656b512b6e15878d3eed0bfc1c3a24f6e55
+    carried_from: v0.3.19-rc2
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-network-prober:v0.3.19-rc1
+        digest: sha256:a1ba8c6aa6524f8c09b1587019ea11ad96892ca4da1d22dbce0ef2fd461bc3a0
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-network-prober:v0.3.19-rc1
+        digest: sha256:a1ba8c6aa6524f8c09b1587019ea11ad96892ca4da1d22dbce0ef2fd461bc3a0
+
+native_binaries:
+  - name: bosun
+    source_hash: sha256:2f778a82c3be8d020b317ac1a232bf1ae9fd22ea688551311988857b7f5869aa
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-bosun-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-bosun-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:a1c58dc90005a737396d76794098a389ff0be55dfc9d3d773da7d26a3302da35
+      - arch: linux-arm64
+        file: frameworks-bosun-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-bosun-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:1e6e82d0094f569a62b36871152cc37684f6a2d44b27131aaea3497c6f77e230
+      - arch: darwin-arm64
+        file: frameworks-bosun-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-bosun-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:8278bf31cc0bf969790c0531e9c3cbc8549ed28ed8b3b0c63c3f6343609bae16
+  - name: bridge
+    source_hash: sha256:d133c88b0912f1921b6e5ba27c19ee7bc5fbe08ce8d218d5f1327f0a9ac0441a
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-bridge-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-bridge-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:1392fd66e86156bce4759a4e155f59ab6a3c6fdc0f7ca01ccf4130df3e7ff0c7
+      - arch: linux-arm64
+        file: frameworks-bridge-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-bridge-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:3a3ba631f4750fa874634dc668abcd154466f21ce3b385bfd44d910078c75724
+      - arch: darwin-arm64
+        file: frameworks-bridge-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-bridge-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:0b40aee5f57d70aa8d00d911e4865bfca5de629b7ae2d334d8c2827b608acfe8
+  - name: chandler
+    source_hash: sha256:b603324934e2dfec35b0b7dd7e57e2db6a64cdb353138a521218891f8619a15b
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-chandler-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-chandler-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:2afe33b40aa46eb810c9f76475c3bf89321e71b91dc8cc3c9a1b677c8c3891b7
+      - arch: linux-arm64
+        file: frameworks-chandler-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-chandler-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:9e83978302ec615bbb24340f9ac0fc7a93aa457654e17456fa6e99c4564f810d
+      - arch: darwin-arm64
+        file: frameworks-chandler-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-chandler-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:f4ace31849d00773324864947d064c57a722840854cf5e000a6a2872f330c28d
+  - name: commodore
+    source_hash: sha256:48cd926714dae697cc0793445c922c44b0f5951f77c333d445cc323e65c270c9
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-commodore-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-commodore-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:d003f2e7a627d2ab7942b5c0d4faae0d00aceaf6bc303b3ec71fb0c163948b94
+      - arch: linux-arm64
+        file: frameworks-commodore-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-commodore-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:810d5739325c0abab438118b64840c4b1cdb0e17d18475cc7b0a4bc241bab237
+      - arch: darwin-arm64
+        file: frameworks-commodore-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-commodore-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:61a72ec48a15738d5f62810e2ab4ae0b05abfc1ee4877b8ea4c379bb44934b79
+  - name: deckhand
+    source_hash: sha256:9042414a203d8a42cd2544b757447f092dd41f85ac491405bcd5b7c02839ef9e
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-deckhand-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-deckhand-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:0d19c11432933445fc1509553a887a895ddc1c58d0187386979c7e362a474dbb
+      - arch: linux-arm64
+        file: frameworks-deckhand-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-deckhand-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:27c08a55c42af9d63a1c324a8504963823af20f40c137dd57fea7b280eae26bc
+      - arch: darwin-arm64
+        file: frameworks-deckhand-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-deckhand-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:ec0e6e4b01158ba8c3082a35c31019dfc6abe4e6cf07bf9a23c12954ba8d5ae6
+  - name: decklog
+    source_hash: sha256:e40b725408b547a57cde5b427c8b7fd486bdb7b56d64798c6bda1d1c5dbb29cb
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-decklog-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-decklog-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:7e8f0397725535d84e48a14d8fca4703a6fa0b55a17c268d0718adf7c715e929
+      - arch: linux-arm64
+        file: frameworks-decklog-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-decklog-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:12ad63dd2c8b9dd9c39d946ca1c40e076935c170b2e29be7f9dc1a45a26d9f86
+      - arch: darwin-arm64
+        file: frameworks-decklog-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-decklog-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:32a8bdb20aaeb71e51845f22db66598333cb92250485f7ec48c0942a06e20e6b
+  - name: foghorn
+    source_hash: sha256:292bcd13cbd9bfec815581ec4cee7877ac8b5257ed956199e8b19dc89dc4d6af
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-foghorn-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-foghorn-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:a17a3a7a44733e41a7808306e13c3fb66e09db65677fdfa33b62fc2bd32d1eaa
+      - arch: linux-arm64
+        file: frameworks-foghorn-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-foghorn-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:b1b5b2f68712485fba2a8edfa59c84b57d4fb8c3a6fc50505bd68c736e6a0262
+  - name: lookout
+    source_hash: sha256:3fc424eff47742596fc7fb3527a90e80178a26a3d9d8d5589adea65ec4383e25
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-lookout-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-lookout-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:f405b9eb3b1a85af6250a27277a9118b3af33dd91f65a4c4ac2f73b64980c89c
+      - arch: linux-arm64
+        file: frameworks-lookout-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-lookout-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:4121080ae3e263b430201abfb4922bc489a89c5cdd6fd41d7892b86dcda2a5bc
+      - arch: darwin-arm64
+        file: frameworks-lookout-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-lookout-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:77e22b93e8b68cd5d9f78b8b1eabfdba398305032e6343015760aa0be80bde4a
+  - name: navigator
+    source_hash: sha256:b10cecda0d6f9767140a13072097a9d89d07e0b31da59b8918ae0f7aeb6e32aa
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-navigator-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-navigator-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:fba31826d4ecf572e8fefd889b9c5c1427743ba4ada4b7cd5eb98418153ab551
+      - arch: linux-arm64
+        file: frameworks-navigator-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-navigator-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:04da7a8bf72aea578ca3d32a781ba29938ceefc05182ce7be9734af12f752ff1
+      - arch: darwin-arm64
+        file: frameworks-navigator-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-navigator-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:d7a10d65bf751141a1b0691cc3fff528eacefef475e752ae184695e02d7a791e
+  - name: network-observer
+    source_hash: sha256:5c06b590d87ddaf373fbb2dcd103e34d0ada19c5686e2f77b04e81460217bc34
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-network-observer-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-network-observer-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:bb07351365e866bf7f69b0014d2f8ec324a11f58a3ab2b869802963dd1a8d286
+      - arch: linux-arm64
+        file: frameworks-network-observer-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-network-observer-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:2bceca41fbbb469877f770885e2b33a30f7963ef0e9dcddd354ca31e6aa247b7
+      - arch: darwin-arm64
+        file: frameworks-network-observer-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-network-observer-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:3f6539a01cd343b9e6ce80a014322ce9aa53c0037e8fbe8de90ee83e3512f9ad
+  - name: periscope-ingest
+    source_hash: sha256:0a055f24f0f6d7334a79b0b42c426cf9037a8051501d79b5e22a7ed75426d2ff
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-periscope-ingest-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-ingest-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:e26dabddf526325838667074bb535720c927726f49c1b357a61c3a7b8e53e194
+      - arch: linux-arm64
+        file: frameworks-periscope-ingest-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-ingest-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:a6ee28238eb5ae16250027d76ff55fbc9fa98d4b4a5b2b40554a6c68c64a4c3d
+      - arch: darwin-arm64
+        file: frameworks-periscope-ingest-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-ingest-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:3914cc93ec55bfccb426f664dc98340b073a0950c4c67539de20b3e9fb2de89c
+  - name: periscope-metering
+    source_hash: sha256:fe71953bbe1c81ce8d1c8120ad390e320388f9d33f145a163880be30ea015c90
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-periscope-metering-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-metering-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:e5a197f1b4c9e5552b1f901818158c2573a5fe4722f4f7b4aeb3d9843d4459d9
+      - arch: linux-arm64
+        file: frameworks-periscope-metering-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-metering-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:c37995c82ad72e859fdf77117ce630127891cbbec842e4a79623f12b59a9d750
+      - arch: darwin-arm64
+        file: frameworks-periscope-metering-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-metering-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:c81dcd781bba44a1e3908ae452e9231c366eb2f78242bd19dc254a2720efdecd
+  - name: periscope-query
+    source_hash: sha256:09e8a0ed0262cd28ad156e8c32c37cfcd7c01ab965ec4a9e1acdd9d6602103df
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-periscope-query-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-query-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:411f3a3dfbbffa9a71abf0937f0fd0c67cd2351fd0724e4c57e9221f6588cd58
+      - arch: linux-arm64
+        file: frameworks-periscope-query-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-query-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:0e2663fed108db362e5065e532d4b4b9a21d55a4b13dec1768c2a282e217f6e7
+      - arch: darwin-arm64
+        file: frameworks-periscope-query-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-periscope-query-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:8c2b98fb6e40f519e64a8fcfaa6e43fc70dcbc97935224f5473054217969c1e8
+  - name: purser
+    source_hash: sha256:495e53f26a63930f019f70572d8c7fb902cbf16f1be4a6ec0f54194ae31b58b3
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-purser-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-purser-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:3f816162bef23250942019d0f4f8138d3018326cabfaea0d5100f86e1bf7ed01
+      - arch: linux-arm64
+        file: frameworks-purser-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-purser-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:f5860d02e3676a7fb7b928cf7ea124f6dc51bbd33e6b03f2a595b6851cf9d2af
+      - arch: darwin-arm64
+        file: frameworks-purser-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-purser-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:de5995f555673cf8decb7d896c80ea5b62c6fa58a69fb4a4a8b6765dd5e2ce57
+  - name: quartermaster
+    source_hash: sha256:8d823c4e49c9e9ccda07a2294a827388b64634715c89396847f8cb198c62639e
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-quartermaster-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-quartermaster-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:89104cd6f7f527e398d9c15e334e8db62dfe957e44a3e4706172f56a4691654c
+      - arch: linux-arm64
+        file: frameworks-quartermaster-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-quartermaster-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:761532a6193d93d8e243858e77666e40f601c3ff4c1de861d3a9d6dad1903926
+  - name: signalman
+    source_hash: sha256:088edefa93bb577076fb194020d461fb1d8a21e99350dee6f429a45b6514606e
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-signalman-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-signalman-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:52135359ee73ae10993f84c112e896db112d5d916339d7fa8e260775bb247a23
+      - arch: linux-arm64
+        file: frameworks-signalman-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-signalman-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:34f3cf4183916caf98572059059256d7478de2272340f22c511720e086ee5cce
+      - arch: darwin-arm64
+        file: frameworks-signalman-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-signalman-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:899b89175fd633c4e836d138954f125af29367ca9ca318f1408f4f0325c863a6
+  - name: skipper
+    source_hash: sha256:d8d42753fe01219c18df6c8db8a3823d02c5ce5250f9884a332ed3dd5f72d270
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-skipper-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-skipper-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:e17defe194a83c2ae62fea32d9b7497a6f2f7b62fc194eef60a46401ad7ee8f1
+      - arch: linux-arm64
+        file: frameworks-skipper-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-skipper-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:ad6b5c2a314c655a81cf45e8213e1a3e8fa572ff07a85be77e2808e0272db581
+      - arch: darwin-arm64
+        file: frameworks-skipper-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-skipper-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:e3b1bf53f593b4fc418e6730ed850975a580800f696d1dd7eab6c6370cc8cc44
+  - name: steward
+    source_hash: sha256:c0b3b4c191a8ee3f72ee1cd3ca1f47cafda64211079ca1f48e717b0dda817196
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-steward-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-steward-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:922ff6d3406db79849cb5d399a8a2db48ce7bcd17c06b448c012e43dc83844e5
+      - arch: linux-arm64
+        file: frameworks-steward-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-steward-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:4c9e9cbd33424eae821903a851d6546ebaa8b3a3b0f26d5040d98b1c38319a70
+      - arch: darwin-arm64
+        file: frameworks-steward-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-steward-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:63f2fe8ca0e59cab8eb3bb44afb0c35a6371f2017e84b9daf4d81c004b5cc12e
+  - name: helmsman
+    source_hash: sha256:c74fef1fded74374ac0850b68f44c38b36cce1463d39e0f7c5c57ce122073eb9
+    artifacts:
+      - arch: linux-amd64
+        file: frameworks-helmsman-v0.3.19-rc3-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-helmsman-v0.3.19-rc3-linux-amd64.tar.gz
+        checksum: sha256:f6fa46c01ca02035aaa34e998ff93e72d992b430e8da728bb1eee89e2f8fa34c
+      - arch: linux-arm64
+        file: frameworks-helmsman-v0.3.19-rc3-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-helmsman-v0.3.19-rc3-linux-arm64.tar.gz
+        checksum: sha256:1f6551e2b7d2970e0169131fa1161c9b76045978a7c90a7415f6ca293c2413d0
+      - arch: darwin-arm64
+        file: frameworks-helmsman-v0.3.19-rc3-darwin-arm64.zip
+        url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc3/frameworks-helmsman-v0.3.19-rc3-darwin-arm64.zip
+        checksum: sha256:d0d9b5e6c9ee4bf9d1692e5ae39eaf9d51b3ce4ad94828738b08e7d2bacb975b
+  - name: network-prober
+    source_hash: sha256:7c7d102507c9701f40c03c7f76bf6656b512b6e15878d3eed0bfc1c3a24f6e55
+    carried_from: v0.3.19-rc2
+    artifacts:
+                - arch: linux-amd64
+                  file: frameworks-network-prober-v0.3.19-rc1-linux-amd64.tar.gz
+                  url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc1/frameworks-network-prober-v0.3.19-rc1-linux-amd64.tar.gz
+                  checksum: sha256:0926743065a361a66fb115038c60020657077ed8353dfbd4e663f27ebd5c5637
+                - arch: linux-arm64
+                  file: frameworks-network-prober-v0.3.19-rc1-linux-arm64.tar.gz
+                  url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc1/frameworks-network-prober-v0.3.19-rc1-linux-arm64.tar.gz
+                  checksum: sha256:e99003c0182ecc929cd601714f1119ee47fc67aa05fd794e6377302b90541ab4
+                - arch: darwin-arm64
+                  file: frameworks-network-prober-v0.3.19-rc1-darwin-arm64.zip
+                  url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc1/frameworks-network-prober-v0.3.19-rc1-darwin-arm64.zip
+                  checksum: sha256:107661584ed5cff9bc14a8e275f883b97eedd11b7a7c2f10baf7fb4cdaf10309
+  - name: privateer
+    source_hash: sha256:18c50aab294a5e304dbed2bb0cb69597c34f918c6c469ae81f21f5ea3762497a
+    carried_from: v0.3.19-rc2
+    artifacts:
+                - arch: linux-amd64
+                  file: frameworks-privateer-v0.3.19-rc2-linux-amd64.tar.gz
+                  url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc2/frameworks-privateer-v0.3.19-rc2-linux-amd64.tar.gz
+                  checksum: sha256:f588286393730e8567ddc1cb4717e6522b8d4951303d37b60fbf71d8fc63876e
+                - arch: linux-arm64
+                  file: frameworks-privateer-v0.3.19-rc2-linux-arm64.tar.gz
+                  url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc2/frameworks-privateer-v0.3.19-rc2-linux-arm64.tar.gz
+                  checksum: sha256:7e4b0a829d9ec95712f27800c66ce6a1df4324ee0784ee2b2a633f8ab125c3fd
+                - arch: darwin-arm64
+                  file: frameworks-privateer-v0.3.19-rc2-darwin-arm64.zip
+                  url: https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v0.3.19-rc2/frameworks-privateer-v0.3.19-rc2-darwin-arm64.zip
+                  checksum: sha256:676c249f7db9e259d69e9745cb6f795995b6ac3a730e3985ae81ba2f2cefff9f
+
+interfaces:
+  - name: logbook
+    service_version: v0.3.19-rc3
+    image: livepeerframeworks/frameworks-logbook:v0.3.19-rc3
+    digest: sha256:74f81c2ae00c17bcc8d3be0820b16bc9dcf04e5cff631bb96c6d2210ad33ad28
+    static_bundle: logbook-build.tar.gz
+    source_hash: sha256:bc84f3678c4237a5e824cd9551966446635f7d9727588c148931de994d08095e
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-logbook:v0.3.19-rc3
+        digest: sha256:74f81c2ae00c17bcc8d3be0820b16bc9dcf04e5cff631bb96c6d2210ad33ad28
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-logbook:v0.3.19-rc3
+        digest: sha256:74f81c2ae00c17bcc8d3be0820b16bc9dcf04e5cff631bb96c6d2210ad33ad28
+  - name: chartroom
+    service_version: v0.3.19-rc2
+    image: livepeerframeworks/frameworks-chartroom:v0.3.19-rc2
+    digest: sha256:6d298099fc5c36932009c5ddc75a8028d87a6a080093c4b58cb71fdb8d824479
+    static_bundle: chartroom-build.tar.gz
+    source_hash: sha256:d7ac06968a1f706325621e818648b9c4be08dd31f5778b218a7fd6c5f5891b55
+    carried_from: v0.3.19-rc2
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-chartroom:v0.3.19-rc2
+        digest: sha256:6d298099fc5c36932009c5ddc75a8028d87a6a080093c4b58cb71fdb8d824479
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-chartroom:v0.3.19-rc2
+        digest: sha256:6d298099fc5c36932009c5ddc75a8028d87a6a080093c4b58cb71fdb8d824479
+  - name: foredeck
+    service_version: v0.3.19-rc2
+    image: livepeerframeworks/frameworks-foredeck:v0.3.19-rc2
+    digest: sha256:f80610ad2a7546244d846f879ff11f774fe29ae889efbffceea20b2368da29b2
+    static_bundle: foredeck-build.tar.gz
+    source_hash: sha256:c78d4c24a6c30e27e7149b9f5e6d57e2d9f536d06763f2a89ac912453825c382
+    carried_from: v0.3.19-rc2
+    images:
+      dockerhub:
+        image: livepeerframeworks/frameworks-foredeck:v0.3.19-rc2
+        digest: sha256:f80610ad2a7546244d846f879ff11f774fe29ae889efbffceea20b2368da29b2
+      ghcr:
+        image: ghcr.io/livepeer-frameworks/frameworks-foredeck:v0.3.19-rc2
+        digest: sha256:f80610ad2a7546244d846f879ff11f774fe29ae889efbffceea20b2368da29b2
+
+external_dependencies:
+  - name: mistserver
+    image: ghcr.io/livepeer-frameworks/mistserver:v0.3.55
+    digest: "sha256:3719f914b1d2dcb58b99fd9da564ad3c27d2c8f57a5bb58d593a7fd00103dd38"
+    release_url: "https://github.com/Livepeer-FrameWorks/mistserver/releases/tag/v0.3.55"
+    release_tag: "v0.3.55"
+    binaries:
+      - name: mistserver-darwin-arm64-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-darwin-arm64-v0.3.55.tar.gz
+        checksum: sha256:3ed06c06d87cad8a42a85d15aab58de0b76709b8e07f37619ff375c9190fed75
+        size_bytes: 165595247
+      - name: mistserver-linux-amd64-debug-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-debug-v0.3.55.tar.gz
+        checksum: sha256:2899c837b1914f34a4b99b4c80f015637e036b5e45e2cc93ca42ddb363d05d22
+        size_bytes: 1208909592
+      - name: mistserver-linux-amd64-onnx-cuda-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-onnx-cuda-v0.3.55.tar.gz
+        checksum: sha256:d382a86d5127b7571956c1ccd7a49e9a4868bde2c7ac0a67486dd4690f2276ab
+        size_bytes: 540273552
+      - name: mistserver-linux-amd64-onnx-openvino-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-onnx-openvino-v0.3.55.tar.gz
+        checksum: sha256:4f1105fdb64c918a211cf7e8e52e8e04cc455026e2955d20f7da19fc9118cd73
+        size_bytes: 158299823
+      - name: mistserver-linux-amd64-onnx-tensorrt-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-onnx-tensorrt-v0.3.55.tar.gz
+        checksum: sha256:5a2d1abdc1b8eb0cfc63be146c5b8c9ff00fffa09b6bfef6ddb89b3a29bef926
+        size_bytes: 340212170
+      - name: mistserver-linux-amd64-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-v0.3.55.tar.gz
+        checksum: sha256:74f0b283486508efef62b09c750d90dfaf841a1a22c6a7160093bfb5018cb0d2
+        size_bytes: 238460088
+      - name: mistserver-linux-arm64-debug-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-arm64-debug-v0.3.55.tar.gz
+        checksum: sha256:d4934742ebd2f57808f71cb8656ffa05afd6ec58950cf28481dfb9252a7f16b4
+        size_bytes: 1153259576
+      - name: mistserver-linux-arm64-v0.3.55.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-arm64-v0.3.55.tar.gz
+        checksum: sha256:73ec73d06325bab8a8e0f41215c700657ee4fa3f42bea041a1d1384c2911d7ef
+        size_bytes: 216869912
+    release_index: {"default_profile":"cpu","profiles":{"coreml":{"cpu_fallback":true,"family":"apple-coreml","installation":"operating-system","platforms":{"darwin/arm64":{"artifact":{"checksum":"sha256:3ed06c06d87cad8a42a85d15aab58de0b76709b8e07f37619ff375c9190fed75","name":"mistserver-darwin-arm64-v0.3.55.tar.gz","size_bytes":165595247,"url":"https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-darwin-arm64-v0.3.55.tar.gz"},"host":{"architecture":"arm64","loader_paths":["/usr/local/lib","/opt/homebrew/lib"],"minimum_release":"15.0","os":"darwin","package_manager":"homebrew","system_packages":["ffmpeg","srt","srtp","libxml2"]}}},"probe_commands":["system_profiler SPHardwareDataType"]},"cpu":{"cpu_fallback":true,"family":"cpu","platforms":{"linux/amd64":{"artifact":{"checksum":"sha256:74f0b283486508efef62b09c750d90dfaf841a1a22c6a7160093bfb5018cb0d2","name":"mistserver-linux-amd64-v0.3.55.tar.gz","size_bytes":238460088,"url":"https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-v0.3.55.tar.gz"},"host":{"architecture":"amd64","distribution":"ubuntu","libc":"glibc","loader_paths":[],"os":"linux","package_manager":"apt","release":"24.04","system_packages":["ca-certificates","curl","ffmpeg","libcjson1","libmbedtls14t64","libmbedx509-1t64","libmbedcrypto7t64","libxml2","librist4","libsrt1.5-openssl","libsrtp2-1","libusrsctp2"]},"image":{"image":"ghcr.io/livepeer-frameworks/mistserver:v0.3.55-amd64","digest":"sha256:64c1304eacc208c6f9f82a6c8f69d7578f6285c31a9d4e1c439ccc9aa290b2d2"}},"linux/arm64":{"artifact":{"checksum":"sha256:73ec73d06325bab8a8e0f41215c700657ee4fa3f42bea041a1d1384c2911d7ef","name":"mistserver-linux-arm64-v0.3.55.tar.gz","size_bytes":216869912,"url":"https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-arm64-v0.3.55.tar.gz"},"host":{"architecture":"arm64","distribution":"ubuntu","libc":"glibc","loader_paths":[],"os":"linux","package_manager":"apt","release":"24.04","system_packages":["ca-certificates","curl","ffmpeg","libcjson1","libmbedtls14t64","libmbedx509-1t64","libmbedcrypto7t64","libxml2","librist4","libsrt1.5-openssl","libsrtp2-1","libusrsctp2"]},"image":{"image":"ghcr.io/livepeer-frameworks/mistserver:v0.3.55-arm64","digest":"sha256:29450efddd3768b7a3568a3ad882cf2db4b186c9076efddf835ec635ac043cda"}}}},"cuda":{"cpu_fallback":true,"device_paths":["/dev/nvidiactl"],"driver_libraries":["libcuda.so.1"],"family":"nvidia-cuda","installation":"external","platforms":{"linux/amd64":{"artifact":{"checksum":"sha256:d382a86d5127b7571956c1ccd7a49e9a4868bde2c7ac0a67486dd4690f2276ab","name":"mistserver-linux-amd64-onnx-cuda-v0.3.55.tar.gz","size_bytes":540273552,"url":"https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-onnx-cuda-v0.3.55.tar.gz"},"host":{"architecture":"amd64","distribution":"ubuntu","libc":"glibc","loader_paths":[],"os":"linux","package_manager":"apt","release":"24.04","system_packages":["ca-certificates","curl","ffmpeg","libcjson1","libmbedtls14t64","libmbedx509-1t64","libmbedcrypto7t64","libxml2","librist4","libsrt1.5-openssl","libsrtp2-1","libusrsctp2"]},"image":{"image":"ghcr.io/livepeer-frameworks/mistserver:v0.3.55-onnx-cuda-amd64","digest":"sha256:d0cb8a96bedaa94055cf45c2beb0c6190898f8e0468301b284a4975efc0953ed"},"reference_runtime_image":"nvidia/cuda:12.8.1-cudnn-runtime-ubuntu24.04@sha256:ac55d124da4882b497f732d8dfd9a702d5447a5f29d08d56da6f64f0a1eb34bc"}},"probe_commands":["nvidia-smi"],"version":"12.8.1"},"openvino":{"cpu_fallback":true,"family":"intel-openvino","installation":"bundled","optional_device_paths":["/dev/dri","/dev/accel"],"platforms":{"linux/amd64":{"artifact":{"checksum":"sha256:4f1105fdb64c918a211cf7e8e52e8e04cc455026e2955d20f7da19fc9118cd73","name":"mistserver-linux-amd64-onnx-openvino-v0.3.55.tar.gz","size_bytes":158299823,"url":"https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-onnx-openvino-v0.3.55.tar.gz"},"host":{"architecture":"amd64","distribution":"ubuntu","libc":"glibc","loader_paths":[],"os":"linux","package_manager":"apt","release":"24.04","system_packages":["ca-certificates","curl","ffmpeg","libcjson1","libmbedtls14t64","libmbedx509-1t64","libmbedcrypto7t64","libxml2","librist4","libsrt1.5-openssl","libsrtp2-1","libusrsctp2","ocl-icd-libopencl1","intel-opencl-icd"]},"image":{"image":"ghcr.io/livepeer-frameworks/mistserver:v0.3.55-onnx-openvino-amd64","digest":"sha256:f470395e77df6a6b0ef2109272b6c27d725706ef2b4f48893e27aa1f06f02487"},"reference_runtime_image":"openvino/ubuntu24_runtime:2026.4.1@sha256:ef00731944b89db0148ff41bae9ef5f581dc9a1a2de90b1dd9a8ce1af69dc7b5"}},"probe_commands":[],"system_packages":["ocl-icd-libopencl1","intel-opencl-icd"],"version":"2026.4.1"},"tensorrt":{"cpu_fallback":true,"cuda_version":"13.0","device_paths":["/dev/nvidiactl"],"driver_libraries":["libcuda.so.1"],"family":"nvidia-tensorrt","installation":"external","platforms":{"linux/amd64":{"artifact":{"checksum":"sha256:5a2d1abdc1b8eb0cfc63be146c5b8c9ff00fffa09b6bfef6ddb89b3a29bef926","name":"mistserver-linux-amd64-onnx-tensorrt-v0.3.55.tar.gz","size_bytes":340212170,"url":"https://github.com/Livepeer-FrameWorks/mistserver/releases/download/v0.3.55/mistserver-linux-amd64-onnx-tensorrt-v0.3.55.tar.gz"},"host":{"architecture":"amd64","distribution":"ubuntu","libc":"glibc","loader_paths":[],"os":"linux","package_manager":"apt","release":"24.04","system_packages":["ca-certificates","curl","ffmpeg","libcjson1","libmbedtls14t64","libmbedx509-1t64","libmbedcrypto7t64","libxml2","librist4","libsrt1.5-openssl","libsrtp2-1","libusrsctp2"]},"image":{"image":"ghcr.io/livepeer-frameworks/mistserver:v0.3.55-onnx-tensorrt-amd64","digest":"sha256:8b80491484eb085380898accd16b662c3050b3a4301e68a0bb5bea487303211c"},"reference_runtime_image":"nvidia/cuda:13.0.1-cudnn-runtime-ubuntu24.04@sha256:6e93a6558a7fc4fbcbf967e5fc2ea9e104df8c2e294dfcfd97fc0be48ab7d75d"}},"probe_commands":["nvidia-smi"],"version":"10.13"}},"release_tag":"v0.3.55","runtime_tag":"v0.3.55","schema":"mistserver.release/v1","source_revision":"a7a9ce516d0f721775d1b66f0ceb7356f13890cc"}
+  - name: go-livepeer
+    image: ghcr.io/livepeer-frameworks/go-livepeer:v0.3.12
+    digest: "sha256:351723dbbf32bd539ad0f28e337a8282738819d6579cdd4257df11345fe1d4ff"
+    release_url: "https://github.com/Livepeer-FrameWorks/go-livepeer/releases/tag/v0.3.12"
+    release_tag: "v0.3.12"
+    binaries:
+      - name: livepeer-darwin-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/go-livepeer/releases/download/v0.3.12/livepeer-darwin-arm64.tar.gz
+        checksum: sha256:d5d7c7c68989e3147d5d8466cb818bed4e986a97bade847414ebcefbaec38853
+        size_bytes: 177223403
+      - name: livepeer-linux-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/go-livepeer/releases/download/v0.3.12/livepeer-linux-amd64.tar.gz
+        checksum: sha256:cbeccc19a8d82273316cd2a3652f1c77cc6708b00fa45f9a52b3ea82949bed69
+        size_bytes: 224757964
+      - name: livepeer-linux-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/go-livepeer/releases/download/v0.3.12/livepeer-linux-arm64.tar.gz
+        checksum: sha256:633af91c0622fd7b97b55c07b18420a6a1f9d2703364fc16ef81c11b173c5bf5
+        size_bytes: 168005375
+      - name: livepeer-linux-gpu-amd64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/go-livepeer/releases/download/v0.3.12/livepeer-linux-gpu-amd64.tar.gz
+        checksum: sha256:1e152b781a76f10b8f3dd1f6135105e9bfc6819f838c211a1cd022a7bc0f5964
+        size_bytes: 226122789
+      - name: livepeer-linux-gpu-arm64.tar.gz
+        url: https://github.com/Livepeer-FrameWorks/go-livepeer/releases/download/v0.3.12/livepeer-linux-gpu-arm64.tar.gz
+        checksum: sha256:cbc309e0f9e83adf5767c0fb55cbed97831e029a58b01db71ee0073c9940a943
+        size_bytes: 169246698
+
+# Infrastructure manifest for FrameWorks platform releases.
+# CI appends this file verbatim to the generated release manifest; the CLI
+# reads it via the manifest fetcher. Each entry pins the version shipped by
+# this platform release. `image:` is the docker reference for docker mode;
+# `artifacts:` carries per-arch URL and optional checksum for native mode.
+
+infrastructure:
+  - name: postgresql
+    version: "18.4"
+    image: pgvector/pgvector:pg18
+    digest: sha256:42e7f6b4e1eceb02ff14e3e6bc6108bbe259abbe83879dc1845d0da1ddeb555d
+    artifacts:
+      - arch: linux-amd64
+        url: https://ftp.postgresql.org/pub/source/v18.4/postgresql-18.4.tar.bz2
+        checksum: sha256:81a81ec695fb0c7901407defaa1d2f7973617154cf27ba74e3a7ab8e64436094
+      - arch: linux-arm64
+        url: https://ftp.postgresql.org/pub/source/v18.4/postgresql-18.4.tar.bz2
+        checksum: sha256:81a81ec695fb0c7901407defaa1d2f7973617154cf27ba74e3a7ab8e64436094
+
+  - name: yugabyte
+    version: "2026.1.1.2"
+    artifacts:
+      - arch: linux-amd64
+        url: https://software.yugabyte.com/releases/2026.1.1.2/yugabyte-2026.1.1.2-b9-linux-x86_64.tar.gz
+        checksum: sha256:488a106dd06d410df1d2414d468997e65abbcecd1f882373a4d39e74fc371b91
+      - arch: linux-arm64
+        url: https://software.yugabyte.com/releases/2026.1.1.2/yugabyte-2026.1.1.2-b9-el8-aarch64.tar.gz
+        checksum: sha256:425eb3db85fb7758564003e6ced9a909286e160ea7770472314efbdd60955670
+
+  - name: kafka
+    version: "4.2.0"
+    image: apache/kafka:4.2.0
+    digest: sha256:9516fb7634bad307d17c33b589fde9023003b0cb761374f500002b980a3149b9
+    artifacts:
+      - arch: linux-amd64
+        url: https://archive.apache.org/dist/kafka/4.2.0/kafka_2.13-4.2.0.tgz
+        checksum: sha512:16ce46e590ba915f01b720ea514445e49c88bf129cf4ceab88878b122d54ef24f0dedb88d0eb178957f58057a6c6a9adbea8b8059307585daea13129b85ba1d8
+      - arch: linux-arm64
+        url: https://archive.apache.org/dist/kafka/4.2.0/kafka_2.13-4.2.0.tgz
+        checksum: sha512:16ce46e590ba915f01b720ea514445e49c88bf129cf4ceab88878b122d54ef24f0dedb88d0eb178957f58057a6c6a9adbea8b8059307585daea13129b85ba1d8
+
+  - name: clickhouse
+    version: "26.8.60.11"
+    image: clickhouse/clickhouse-server:26.8.60.11
+    digest: sha256:aaa47f90455292d14ce649d8ede85b449270098fbfbdb718c1d431a488cbcb00
+    artifacts:
+      - arch: linux-amd64
+        url: https://packages.clickhouse.com/tgz/lts/clickhouse-common-static-26.8.60.11-amd64.tgz
+        checksum: sha512:9387ce88adf6187bda71dca3bae9837db6665a94f5ec80bb6ccfbab987e67010e0e1c2071ad266c59e106d22b2e68954407f9dfc5e20126789f0db8e4b6387bd
+      - arch: linux-arm64
+        url: https://packages.clickhouse.com/tgz/lts/clickhouse-common-static-26.8.60.11-arm64.tgz
+        checksum: sha512:028c96983b92f6ecd8391f4505b8904f26329964c256bd0ca26a840fff686600dbc88af2864fb6f352b15c9eaeb7e4d0f7a4fa2ac202014c517415ae66ee3097
+
+  - name: prometheus
+    version: "3.5.3"
+    image: prom/prometheus:v3.5.3
+    digest: sha256:ddc2493835a1509976d5e4e0c94199c4f843ce1f42dd6bcfc8231ba734a93ff7
+
+  - name: victoriametrics
+    version: "v1.143.0"
+    image: victoriametrics/victoria-metrics:v1.143.0
+    digest: sha256:59b229f9b5ac32bb28c5ad94fc3019e34e82a3137f27f6ede6f73edeeefc2c64
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/victoria-metrics-linux-amd64-v1.143.0.tar.gz
+        checksum: sha256:bb6eaed4a3eb28ab09173625bd81750604e8fabec9e37599174cb07807881d0f
+      - arch: linux-arm64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/victoria-metrics-linux-arm64-v1.143.0.tar.gz
+        checksum: sha256:c66799f70ba8af80ffc0575de7da55fb80da3c06ce3e4837a54cfe914bd40559
+
+  - name: vmauth
+    version: "v1.143.0"
+    image: victoriametrics/vmauth:v1.143.0
+    digest: sha256:d51ce2853b910add47793f0c90884bf98ef4f72f7844c8d4ecd43e3d03229f28
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-linux-amd64-v1.143.0.tar.gz
+        checksum: sha256:a2f6f1cec8233c34b3df7ade591adbadbedfa79b96e8845565d3fd75d1d604f7
+      - arch: linux-arm64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-linux-arm64-v1.143.0.tar.gz
+        checksum: sha256:e636c40dcb2ba39c7d837449e3609772d01162b82d96cb35e7bfba52cc6acdb1
+
+  - name: vmagent
+    version: "v1.143.0"
+    image: victoriametrics/vmagent:v1.143.0
+    digest: sha256:17845d16e75e861eb6dc6c6ca573c0b474b3e5193eac68203ade1f9213b01c35
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-linux-amd64-v1.143.0.tar.gz
+        checksum: sha256:a2f6f1cec8233c34b3df7ade591adbadbedfa79b96e8845565d3fd75d1d604f7
+      - arch: linux-arm64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-linux-arm64-v1.143.0.tar.gz
+        checksum: sha256:e636c40dcb2ba39c7d837449e3609772d01162b82d96cb35e7bfba52cc6acdb1
+      - arch: darwin-amd64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-darwin-amd64-v1.143.0.tar.gz
+        checksum: sha256:bed21b998b5a51b313afe12a79cab272e6f5d6c95821055a58cca1f311a1e88e
+      - arch: darwin-arm64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-darwin-arm64-v1.143.0.tar.gz
+        checksum: sha256:a7b0ebc9b724707bb6dbe5d8dd298347aa501c031be83bd9bbf91a8a0477bf6b
+
+  - name: vmalert
+    version: "v1.143.0"
+    image: victoriametrics/vmalert:v1.143.0
+    digest: sha256:7212161ea40e20d56cdfbb5e9cc2488121755be0cc8cca3fb3d65be50740c813
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-linux-amd64-v1.143.0.tar.gz
+        checksum: sha256:a2f6f1cec8233c34b3df7ade591adbadbedfa79b96e8845565d3fd75d1d604f7
+      - arch: linux-arm64
+        url: https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.143.0/vmutils-linux-arm64-v1.143.0.tar.gz
+        checksum: sha256:e636c40dcb2ba39c7d837449e3609772d01162b82d96cb35e7bfba52cc6acdb1
+
+  - name: alertmanager
+    version: "0.34.0"
+    image: prom/alertmanager:v0.34.0
+    digest: sha256:690c7b525f4367aa91f73e2f91c632206d32e97c6384bdbf2fb7a861b420340d
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/prometheus/alertmanager/releases/download/v0.34.0/alertmanager-0.34.0.linux-amd64.tar.gz
+        checksum: sha256:19c75a11d8c03dc4ade7abdbddfb3a8f28c9e7b000d0849cda0cd71dffd74a03
+      - arch: linux-arm64
+        url: https://github.com/prometheus/alertmanager/releases/download/v0.34.0/alertmanager-0.34.0.linux-arm64.tar.gz
+        checksum: sha256:a96ef16598ddc58e84d28167b3352b30e3205698d76c56ef467e4504d7664da4
+
+  # Prometheus JMX exporter javaagent loaded into Kafka brokers, KRaft
+  # controllers and MirrorMaker2 workers. The jar is JVM bytecode, so both
+  # architectures pin the same artifact.
+  - name: jmx-prometheus-javaagent
+    version: "1.6.0"
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/prometheus/jmx_exporter/releases/download/1.6.0/jmx_prometheus_javaagent-1.6.0.jar
+        checksum: sha256:a95983fd96e865d2bcdf911cc500e7c82808c27ab9fd226bf96732b6c3d8c46e
+      - arch: linux-arm64
+        url: https://github.com/prometheus/jmx_exporter/releases/download/1.6.0/jmx_prometheus_javaagent-1.6.0.jar
+        checksum: sha256:a95983fd96e865d2bcdf911cc500e7c82808c27ab9fd226bf96732b6c3d8c46e
+
+  # Host exporter installed beside every vmagent and edge vmagent: disk,
+  # filesystem, memory, load, systemd unit state and restart counters, plus the
+  # textfile collector that carries the host crash scan.
+  - name: node-exporter
+    version: "1.12.1"
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/prometheus/node_exporter/releases/download/v1.12.1/node_exporter-1.12.1.linux-amd64.tar.gz
+        checksum: sha256:b51d8a76aa2a9156a55d501aca6276fae09e262259a5e4e831d2c2222f084e63
+      - arch: linux-arm64
+        url: https://github.com/prometheus/node_exporter/releases/download/v1.12.1/node_exporter-1.12.1.linux-arm64.tar.gz
+        checksum: sha256:ad35b605f9954b9f1ffddf5ba054bdc5a98d790b9eae5291e1eeb83f1ecbd0e7
+
+  # Per-instance Redis/Valkey exporter installed beside every non-Sentinel
+  # instance.
+  - name: redis-exporter
+    version: "1.94.0"
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/oliver006/redis_exporter/releases/download/v1.94.0/redis_exporter-v1.94.0.linux-amd64.tar.gz
+        checksum: sha256:eaf433a64e6418235b25d4ec815d64759898f314d64dbb1fb074ca354f81b18b
+      - arch: linux-arm64
+        url: https://github.com/oliver006/redis_exporter/releases/download/v1.94.0/redis_exporter-v1.94.0.linux-arm64.tar.gz
+        checksum: sha256:a0b6bd03f1d3fbbb60d74690d7553cf8ef0614d2e1a457d81fa5f72d63d2de21
+
+  # Exporter installed beside every vanilla PostgreSQL instance.
+  - name: postgres-exporter
+    version: "0.20.1"
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/prometheus-community/postgres_exporter/releases/download/v0.20.1/postgres_exporter-0.20.1.linux-amd64.tar.gz
+        checksum: sha256:89d4f7e7920cad48fdc3133f789556ef5253c330a9f5fdace3bdb6344c0a8b5a
+      - arch: linux-arm64
+        url: https://github.com/prometheus-community/postgres_exporter/releases/download/v0.20.1/postgres_exporter-0.20.1.linux-arm64.tar.gz
+        checksum: sha256:d5d86fb98bb1f26b088d1a6fda07fd6b6f035cb5d40492f75ec3bfebb5ddfe9d
+
+  - name: grafana
+    version: "13.0.13"
+    image: grafana/grafana:13.0.13
+    digest: sha256:9b031995a5483a44f80a5dd214a70cecb31448b42d765b44d3756e17b855775f
+
+  - name: nginx
+    version: "1.30.8"
+    image: nginx:1.30.8-alpine
+    digest: sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
+
+  - name: listmonk
+    version: "v6.2.0"
+    image: listmonk/listmonk:v6.2.0
+    digest: sha256:f535d59e14991337a9f2d570273685378ae86b0d7698c3e00da444e3bc205286
+
+  - name: chatwoot
+    version: "v4.13.0"
+    image: chatwoot/chatwoot:v4.13.0
+    digest: sha256:4c96ec530e5f5dc81428357fd1c5b31a2b30f9e0ce84c5a59befb39031a7dace
+
+  - name: metabase
+    version: "v0.60.17"
+    image: metabase/metabase:v0.60.17
+    digest: sha256:3cec20f74e1bc26a845a51a93a463e50d4b67eb88fa6408edf2a1e10fc3ed21b
+
+  - name: valkey
+    version: "9.0"
+    image: valkey/valkey:9.0-alpine
+    digest: sha256:d1cc70645bbcef743615463a2fa4616e841407545e18f560aed0c49671a90147
+
+  - name: caddy
+    version: "2.11.9"
+    image: caddy:2.11.9
+    digest: sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_amd64.tar.gz
+        checksum: sha512:0e85544340290a16ce4bfb76fe7d65e9de1bf3a6e67f5ccfff30b30d27ea4c73e078077b7bf3e58ae60b6b12e44327705287059c775bca5782e8ee85ea7edd75
+      - arch: linux-arm64
+        url: https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_arm64.tar.gz
+        checksum: sha512:9e5e76d7888542924de2c25353ae87c5f77e2a22c5b1198633cae13688922282e05383d142599205c88d8d80eee5e967d291214d7abce4835329a191b20dd6e0
+      - arch: darwin-amd64
+        url: https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_mac_amd64.tar.gz
+        checksum: sha512:c36155058098d916a2f3049be3ade6ccb0a1cb0cf3cb50ee8806ea67d5249e567cf053024a5a4d2d50df5ec338c84c52aae1dfb147dfc62cabe1574a36d39282
+      - arch: darwin-arm64
+        url: https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_mac_arm64.tar.gz
+        checksum: sha512:166a8fdd183dc597ebe3a12d71e2e8eb313ab673ae8d3e286cb92bb0078d04233c23347543f7d7e8285b44136416e6718b0d106afe973de8ede4d81b6809c6bb
+
+  - name: goss
+    version: "0.4.9"
+    artifacts:
+      - arch: linux-amd64
+        url: https://github.com/goss-org/goss/releases/download/v0.4.9/goss-linux-amd64
+        checksum: sha256:87dd36cfa1b8b50554e6e2ca29168272e26755b19ba5438341f7c66b36decc19
+      - arch: linux-arm64
+        url: https://github.com/goss-org/goss/releases/download/v0.4.9/goss-linux-arm64
+        checksum: sha256:14fd24ac08236559f4809e6a627792d1b947ed98654bba1662ef1d6122d77e18
+      - arch: darwin-arm64
+        url: https://github.com/goss-org/goss/releases/download/v0.4.9/goss-darwin-arm64
+        checksum: sha256:111d2ada89f8787838d176011de2fd0cfe8959c64c2698ce28feb587337d01fc
